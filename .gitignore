@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/skills.json
+data/skills_backup_*.json
+.venv/
